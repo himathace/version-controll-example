@@ -13,6 +13,8 @@
         <option value="nermal">Nermal</option>
         <option value="pooky">Pooky</option>
         <option value="john">John</option>
+        <option value="fourarms">Four Arms</option>
+        <option value="ben10">ben10</option>
     </select>
     <div>
         <img id="characterImage" src="images/garfield.png" alt="Character" width="300">
@@ -38,6 +40,10 @@
                 imageElement.src = 'images/nermal.webp';
             }else if(selectedCharacter === 'pooky'){
                 imageElement.src='images/Pookie.webp'
+            } else if (selectedCharacter === 'fourarms') {
+                imageElement.src = 'images/four-arms.png';
+            } else if (selectedCharacter === 'ben10') {
+                imageElement.src = 'images/ben10.webp';
             }
             
             // Update alt text
