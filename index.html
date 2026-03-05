@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Select Characters</h1>
+    <select id="characterSelect">
+        <option value="garfield">Garfield</option>
+        <option value="odie">Odie</option>
+        <option value="nermal">Nermal</option>
+        <option value="pooky">Pooky</option>
+        <option value="john">John</option>
+    </select>
+    <div>
+        <img id="characterImage" src="images/garfield.png" alt="Character" width="300">
+    </div>
+    
+    <script>
+        // Get references to the select and image elements
+        const selectElement = document.getElementById('characterSelect');
+        const imageElement = document.getElementById('characterImage');
+        
+        // Listen for changes on the select element
+        selectElement.addEventListener('change', function() {
+            const selectedCharacter = this.value;
+            
+            // Update the image based on selection
+            if (selectedCharacter === 'garfield') {
+                imageElement.src = 'images/garfield.png';
+            } else if (selectedCharacter === 'john') {
+                imageElement.src = 'images/john.webp';
+            } else if (selectedCharacter === 'odie') {
+                imageElement.src = 'images/odie.webp';
+            } else if (selectedCharacter === 'nermal') {
+                imageElement.src = 'images/nermal.webp';
+            }else if(selectedCharacter === 'pooky'){
+                imageElement.src='images/Pookie.webp'
+            }
+            
+            // Update alt text
+            imageElement.alt = selectedCharacter;
+        });
+    </script>
+</body>
+</html>
